@@ -1,5 +1,5 @@
 
-# ⚽ Sports Analysis Study (Spor Analizi Çalışması)
+# ⚽ Sports Analysis Study
 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/halukcansarioz/spor-analizi-calismasi/blob/main/veri_madencili%C4%9Fi.ipynb)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
